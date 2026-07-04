@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Точка контакту</title>
+    <link rel="stylesheet" href="styles.css?v=25" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="brand" data-screen-link="home">
+          <div class="brand-mark">ТК</div>
+          <div>
+            <strong>Точка контакту</strong>
+            <span>підтримка працівників</span>
+            <small>анонімні звернення, консультації та самодопомога</small>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="ghost-button" data-screen-link="join">Приєднатися до консультації</button>
+          <button class="primary-button" data-screen-link="consultation">Записатися на консультацію</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Демо-платформа</p>
+            <h1 id="page-title">Точка контакту</h1>
+          </div>
+        </header>
+
+        <section class="screen active" id="home" aria-labelledby="home-title">
+          <div class="home-spotlight">
+            <div class="week-topic">
+              <p class="eyebrow">Тема тижня</p>
+              <h2 id="home-title">Як відновитися після напруженої зміни</h2>
+              <p>
+                Цього тижня фокус на коротких способах відновлення: як знизити напруження
+                після складної розмови, швидше перемкнутися після зміни та вчасно помітити
+                накопичену втому.
+              </p>
+              <div class="topic-actions">
+                <button class="primary-button" data-screen-link="week-themes">Відкрити матеріали</button>
+                <button class="secondary-button" data-screen-link="suggest-topic">Запропонувати тему тижня</button>
+              </div>
+            </div>
+            <div class="info-column">
+              <article class="info-card" data-screen-link="materials" role="button" tabindex="0">
+                <span>Корисно зараз</span>
+                <h3>Перед складною розмовою</h3>
+                <p>Сформулюйте один головний факт, одне прохання та один бажаний результат.</p>
+              </article>
+              <article class="info-card" data-screen-link="week-themes" role="button" tabindex="0">
+                <span>Тема минулого тижня</span>
+                <h3>Головний сигнал: втома</h3>
+                <p>За анонімними відповідями найчастіше відзначають нестачу відновлення між змінами.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="quick-grid">
+            <article class="quick-card" data-screen-link="anonymous" role="button" tabindex="0">
+              <span class="card-icon">?</span>
+              <h3>Анонімне звернення</h3>
+              <p>Можна описати ситуацію без імені та посади.</p>
+            </article>
+            <article class="quick-card" data-screen-link="consultation" role="button" tabindex="0">
+              <span class="card-icon">+</span>
+              <h3>Запис на консультацію</h3>
+              <p>Очна або онлайн консультація.</p>
+            </article>
+            <article class="quick-card" data-screen-link="urgent" role="button" tabindex="0">
+              <span class="card-icon">!</span>
+              <h3>Допомога зараз</h3>
+              <p>Швидкий спосіб залишити термінове звернення.</p>
+            </article>
+            <article class="quick-card" data-screen-link="materials" role="button" tabindex="0">
+              <span class="card-icon">i</span>
+              <h3>Самодопомога</h3>
+              <p>Короткі матеріали для складних робочих ситуацій.</p>
+            </article>
+            <article class="quick-card pulse-card" data-screen-link="pulse" role="button" tabindex="0">
+              <span class="card-icon">~</span>
+              <h3>Пульс колективу</h3>
+              <strong>6.8/10</strong>
+              <p>Поточна анонімна оцінка стану колективу. Залиште свою оцінку, щоб вплинути на загальний показник.</p>
+            </article>
+          </div>
+
+          <div class="trust-band">
+            <div>
+              <h3>Принцип роботи психолога</h3>
+              <p>
+                Психолог працює на боці підтримки працівника: допомагає розібратися в ситуації,
+                зберігає конфіденційність і не передає особисті звернення без згоди.
+              </p>
+            </div>
+            <button class="secondary-button" data-screen-link="psychologist-info">Дізнатися більше</button>
+          </div>
+        </section>
+
+        <section class="screen" id="psychologist-info" aria-labelledby="psychologist-info-title">
+          <div class="section-heading">
+            <p class="eyebrow">Знайомство зі спеціалістом</p>
+            <h2 id="psychologist-info-title">Психолог підприємства</h2>
+            <p>Цей екран допомагає працівнику зрозуміти, з ким він комунікує і з якими питаннями можна звертатися.</p>
+          </div>
+
+          <div class="psychologist-layout">
+            <div class="photo-placeholder">
+              <span>Фото психолога</span>
+            </div>
+            <div class="psychologist-copy">
+              <h3>Підтримка без осуду та зайвого формалізму</h3>
+              <p>
+                Тут можна коротко описати досвід спеціаліста, формат роботи, принципи
+                конфіденційності та ситуації, з якими працівники можуть звертатися.
+                Текст і фото можна буде замінити на реальні.
+              </p>
+              <p>
+                Мета консультації — допомогти людині краще зрозуміти свій стан, знайти
+                наступний крок і отримати підтримку у складній робочій або особистій ситуації.
+              </p>
+            </div>
+          </div>
+
+          <div class="specialist-grid">
+            <article class="specialist-card">
+              <div class="specialist-photo">Фото психологині</div>
+              <div>
+                <h3>Психологиня підприємства</h3>
+                <p>Тут може бути коротка інформація про спеціалістку: досвід, формат консультацій, принципи роботи та години прийому.</p>
+              </div>
+            </article>
+            <article class="specialist-card">
+              <div class="specialist-photo">Фото лікаря</div>
+              <div>
+                <h3>Лікар або медичний спеціаліст</h3>
+                <p>Тут може бути інформація про лікаря: коли звертатися, які питання можна обговорити та як отримати направлення.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="psych-materials">
+            <article class="psych-material-card">
+              <h3>Як зрозуміти, що потрібен психолог</h3>
+              <p>Ознаки, що варто поговорити зі спеціалістом, навіть якщо ситуація здається “не настільки серйозною”.</p>
+              <button class="text-button" type="button">Читати докладніше</button>
+            </article>
+            <article class="psych-material-card">
+              <h3>Коли звертатися до психіатра</h3>
+              <p>Коротке пояснення, у яких випадках психологічної консультації може бути недостатньо.</p>
+              <button class="text-button" type="button">Читати докладніше</button>
+            </article>
+            <article class="psych-material-card">
+              <h3>Як оцінити свій стан</h3>
+              <p>Питання для самоперевірки: сон, напруження, виснаження, тривога та здатність відновлюватися.</p>
+              <button class="text-button" type="button">Читати докладніше</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="suggest-topic" aria-labelledby="suggest-topic-title">
+          <div class="section-heading">
+            <p class="eyebrow">Ідея для наступного матеріалу</p>
+            <h2 id="suggest-topic-title">Запропонувати тему тижня</h2>
+            <p>Якщо є тема, яка зараз важлива для вас або колективу, її можна запропонувати анонімно.</p>
+          </div>
+
+          <form class="demo-form" data-demo-form="suggest-topic">
+            <label>
+              Яку тему варто розкрити?
+              <input type="text" required placeholder="Наприклад: відновлення після конфлікту" />
+            </label>
+            <label>
+              Чому це важливо?
+              <textarea rows="5" placeholder="Коротко опишіть, чому ця тема може бути корисною"></textarea>
+            </label>
+            <button class="primary-button" type="submit">Надіслати пропозицію</button>
+            <div class="success-message" hidden></div>
+          </form>
+        </section>
+
+        <section class="screen" id="join" aria-labelledby="join-title">
+          <div class="section-heading">
+            <p class="eyebrow">Для запланованої зустрічі</p>
+            <h2 id="join-title">Приєднатися до консультації</h2>
+            <p>
+              Демо-екран для працівника, який уже записався на консультацію та отримав код
+              або приватне посилання від психолога.
+            </p>
+          </div>
+
+          <div class="join-layout">
+            <form class="demo-form join-form" data-demo-form="join">
+              <label>
+                Код консультації або посилання
+                <input type="text" placeholder="Наприклад: TK-204-58 або приватне посилання" />
+              </label>
+              <label>
+                Ім'я для входу, якщо потрібно
+                <input type="text" placeholder="Можна вказати ім'я або залишити поле порожнім" />
+              </label>
+              <button class="primary-button" type="submit">Перевірити доступ</button>
+              <div class="success-message" hidden></div>
+            </form>
+
+            <aside class="join-note">
+              <span>Демо</span>
+              <h3>Відеозустріч не запускається</h3>
+              <p>
+                У цьому прототипі показано тільки сценарій входу. У реальній версії після
+                перевірки коду тут могла б відкриватися захищена відеокімната або сторінка
+                з інструкціями для підключення.
+              </p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="screen" id="week-themes" aria-labelledby="week-themes-title">
+          <div class="section-heading">
+            <p class="eyebrow">Добірка матеріалів</p>
+            <h2 id="week-themes-title">Теми тижня</h2>
+            <p>Короткі теми для профілактики, самодопомоги та спокійнішої комунікації на роботі.</p>
+          </div>
+
+          <div class="week-list">
+            <article class="week-card current">
+              <span>Поточний тиждень</span>
+              <h3>Як відновитися після напруженої зміни</h3>
+              <p>Короткі способи знизити напруження, перемкнутися після роботи та помітити накопичену втому.</p>
+              <button class="text-button">Читати докладніше</button>
+            </article>
+            <article class="week-card">
+              <span>Минулий тиждень</span>
+              <h3>Головний сигнал: втома</h3>
+              <p>Як відрізнити звичайну втому від стану, коли потрібні відновлення, підтримка або консультація.</p>
+              <button class="text-button">Читати докладніше</button>
+            </article>
+            <article class="week-card">
+              <span>2 тижні тому</span>
+              <h3>Перед складною розмовою</h3>
+              <p>Як підготуватися до розмови з колегою або керівником, щоб залишатися в межах фактів і прохання.</p>
+              <button class="text-button">Читати докладніше</button>
+            </article>
+            <article class="week-card">
+              <span>3 тижні тому</span>
+              <h3>Як попросити про допомогу</h3>
+              <p>Фрази та простий порядок дій, якщо важко почати розмову або пояснити, що саме потрібно.</p>
+              <button class="text-button">Читати докладніше</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="anonymous" aria-labelledby="anonymous-title">
+          <div class="section-heading">
+            <p class="eyebrow">Без зазначення імені</p>
+            <h2 id="anonymous-title">Анонімне звернення</h2>
+            <p>Опишіть, що відбувається. Контакт можна залишити лише за бажанням.</p>
+          </div>
+
+          <form class="demo-form" data-demo-form="anonymous">
+            <div class="form-row">
+              <label>
+                Тема звернення
+                <select required>
+                  <option>Конфліктна ситуація</option>
+                  <option>Робочі умови та навантаження</option>
+                  <option>Психологічний стан</option>
+                  <option>Комунікація в колективі</option>
+                  <option>Інше</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Що сталося?
+              <textarea
+                required
+                rows="7"
+                placeholder="Наприклад: у відділі часто виникають напружені розмови, після зміни складно відновитися..."
+              ></textarea>
+            </label>
+            <label class="check-line feedback-toggle">
+              <input type="checkbox" data-toggle-contact />
+              <span>Хочу отримати зворотний зв'язок від психолога</span>
+            </label>
+            <label class="contact-field" hidden>
+              Контакт для відповіді
+              <input type="text" placeholder="Телефон, пошта або внутрішній контакт" />
+            </label>
+            <div class="form-footer">
+              <p>Якщо не обирати зворотний зв'язок, звернення буде передано психологу без контактних даних.</p>
+              <button class="primary-button" type="submit">Надіслати звернення</button>
+            </div>
+            <div class="success-message" hidden></div>
+          </form>
+        </section>
+
+        <section class="screen" id="consultation" aria-labelledby="consultation-title">
+          <div class="section-heading">
+            <p class="eyebrow">Особиста підтримка</p>
+            <h2 id="consultation-title">Запис на консультацію</h2>
+            <p>Оберіть зручний формат. Психолог підтвердить час і спосіб зв'язку.</p>
+          </div>
+
+          <form class="demo-form" data-demo-form="consultation">
+            <div class="option-grid">
+              <label class="choice-card">
+                <input type="radio" name="format" checked />
+                <span>Очна зустріч</span>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="format" />
+                <span>Онлайн</span>
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Тема
+                <select required>
+                  <option>Конфліктна ситуація</option>
+                  <option>Робочі умови та навантаження</option>
+                  <option>Психологічний стан</option>
+                  <option>Комунікація в колективі</option>
+                  <option>Інше</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Контакт для зв'язку
+                <input type="text" required placeholder="Телефон або пошта" />
+              </label>
+              <label>
+                Як краще зв'язатися
+                <select required>
+                  <option>Краще написати</option>
+                  <option>Можна зателефонувати</option>
+                </select>
+              </label>
+            </div>
+            <button class="primary-button" type="submit">Створити заявку</button>
+            <div class="success-message" hidden></div>
+          </form>
+        </section>
+
+        <section class="screen" id="urgent" aria-labelledby="urgent-title">
+          <div class="urgent-layout urgent-layout-full">
+            <div class="urgent-copy">
+              <p class="eyebrow">Швидка реакція</p>
+              <h2 id="urgent-title">Якщо вам потрібна допомога зараз</h2>
+              <p>
+                Якщо стан здається гострим або ви відчуваєте, що не справляєтеся, оберіть
+                швидкий спосіб зв'язку. Якщо є безпосередня загроза життю чи здоров'ю,
+                зверніться до екстрених служб.
+              </p>
+              <div class="contact-list">
+                <div>
+                  <strong>Психолог підприємства</strong>
+                  <span>Внутрішній номер: 7818</span>
+                </div>
+                <div>
+                  <strong>Здоровпункт</strong>
+                  <span>Внутрішні номери: 8808, 8865</span>
+                </div>
+                <div>
+                  <strong>Гарячі лінії психологічної допомоги</strong>
+                  <span>Актуальні зовнішні контакти додаються відповідальним спеціалістом</span>
+                </div>
+              </div>
+              <div class="quick-exercise">
+                <p class="eyebrow">Вправа для швидкого реагування</p>
+                <h3>Дихання 4-4-6</h3>
+                <p>
+                  Зробіть повільний вдих на 4 рахунки, затримайте дихання на 4 рахунки,
+                  видихайте на 6 рахунків. Повторіть 4 рази, зосереджуючись на опорі під ногами.
+                </p>
+              </div>
+              <div class="urgent-more">
+                <button class="secondary-button" data-screen-link="exercises">Більше вправ</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="exercises" aria-labelledby="exercises-title">
+          <div class="section-heading">
+            <p class="eyebrow">Саморегуляція</p>
+            <h2 id="exercises-title">Швидкі вправи</h2>
+            <p>Короткі вправи, які можна використати під час напруження або після складної ситуації.</p>
+          </div>
+
+          <div class="exercise-grid">
+            <article class="exercise-card">
+              <h3>Дихання 4-4-6</h3>
+              <p>Повільний вдих, коротка пауза та довший видих допомагають знизити напруження.</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+            <article class="exercise-card">
+              <h3>5 предметів навколо</h3>
+              <p>Назвіть 5 речей, які бачите, 4 звуки, 3 відчуття в тілі, 2 запахи та 1 дію зараз.</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+            <article class="exercise-card">
+              <h3>Опора під ногами</h3>
+              <p>Перенесіть увагу на стопи, відчуйте поверхню під ними та зробіть кілька повільних видихів.</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+            <article class="exercise-card">
+              <h3>Пауза перед відповіддю</h3>
+              <p>Перед складною фразою зробіть паузу, назвіть факт і сформулюйте прохання без оцінок.</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+            <article class="exercise-card">
+              <h3>Напруга і розслаблення</h3>
+              <p>Стисніть долоні на кілька секунд, потім повільно розслабте й відстежте різницю.</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+            <article class="exercise-card">
+              <h3>Одна наступна дія</h3>
+              <p>Запитайте себе: що я можу зробити найближчими двома хвилинами, щоб стало трохи легше?</p>
+              <button class="small-button" type="button">Почати вправу</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="materials" aria-labelledby="materials-title">
+          <div class="section-heading">
+            <p class="eyebrow">Короткі практики</p>
+            <h2 id="materials-title">Матеріали самодопомоги</h2>
+            <p>Невеликі тексти й вправи, які можна відкрити у складний момент.</p>
+          </div>
+          <div class="materials-grid">
+            <article class="material-card">
+              <span>Стрес</span>
+              <h3>5 хвилин, щоб знизити напруження</h3>
+              <p>Проста послідовність дихання, уваги до тіла та повернення до поточного завдання.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+            <article class="material-card">
+              <span>Конфлікт</span>
+              <h3>Як підготуватися до складної розмови</h3>
+              <p>Що сформулювати заздалегідь, щоб розмова не перетворилася на взаємні звинувачення.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+            <article class="material-card">
+              <span>Вигорання</span>
+              <h3>Ознаки, які не варто ігнорувати</h3>
+              <p>Як відрізнити звичайну втому від стану, де потрібна підтримка та відновлення.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+            <article class="material-card">
+              <span>Адаптація</span>
+              <h3>Перші тижні на новому місці</h3>
+              <p>Як просити уточнення, не перевантажуватися і швидше відчути себе впевненіше.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+            <article class="material-card">
+              <span>Тривога</span>
+              <h3>Що робити, якщо думки прискорилися</h3>
+              <p>Короткий алгоритм, який допомагає повернутися до фактів і знизити внутрішнє напруження.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+            <article class="material-card">
+              <span>Комунікація</span>
+              <h3>Як попросити про допомогу</h3>
+              <p>Фрази та структура звернення, якщо складно почати розмову з колегою або керівником.</p>
+              <button class="text-button">Відкрити</button>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="pulse" aria-labelledby="pulse-title">
+          <div class="section-heading">
+            <p class="eyebrow">Анонімне мініопитування</p>
+            <h2 id="pulse-title">Пульс колективу</h2>
+            <p>Відповіді допомагають бачити загальний емоційний фон, а не контролювати окремих людей.</p>
+          </div>
+          <form class="pulse-form" data-demo-form="pulse">
+            <label>
+              Як ви оцінюєте свій стан сьогодні?
+              <input type="range" min="1" max="10" value="7" />
+            </label>
+            <label>
+              Наскільки ви відчуваєте втому?
+              <input type="range" min="1" max="10" value="6" />
+            </label>
+            <label>
+              Чи є напруження в колективі?
+              <select>
+                <option>Скоріше ні</option>
+                <option>Іноді є</option>
+                <option>Так, помітне</option>
+                <option>Складно відповісти</option>
+              </select>
+            </label>
+            <button class="primary-button" type="submit">Надіслати відповіді</button>
+            <div class="success-message" hidden></div>
+          </form>
+        </section>
+
+        <section class="screen" id="dashboard" aria-labelledby="dashboard-title">
+          <div class="section-heading">
+            <p class="eyebrow">Робоче місце спеціаліста</p>
+            <h2 id="dashboard-title">Панель психолога</h2>
+            <p>Демонстраційний вигляд звернень, записів, мініопитувань і загальної аналітики без персональних даних.</p>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card">
+              <span>Анонімні звернення</span>
+              <strong>8</strong>
+            </article>
+            <article class="metric-card">
+              <span>Записи на консультацію</span>
+              <strong>6</strong>
+            </article>
+            <article class="metric-card">
+              <span>Відповіді пульсу</span>
+              <strong>42</strong>
+            </article>
+            <article class="metric-card">
+              <span>Запропоновані теми</span>
+              <strong>5</strong>
+            </article>
+            <article class="metric-card">
+              <span>Середня втома</span>
+              <strong>6.8/10</strong>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Анонімні звернення</h3>
+                <span>форма звернення</span>
+              </div>
+              <div class="request-list">
+                <article class="request-card high">
+                  <div>
+                    <strong>A-204</strong>
+                    <span>Конфліктна ситуація · потрібен зворотний зв'язок</span>
+                  </div>
+                  <p>У відділі зростає напруження, після зміни складно відновитися.</p>
+                  <button class="small-button">Взяти в роботу</button>
+                </article>
+                <article class="request-card">
+                  <div>
+                    <strong>A-205</strong>
+                    <span>Робочі умови та навантаження · без контакту</span>
+                  </div>
+                  <p>Працівник описує втому, нестачу перерв і складність відновлення між змінами.</p>
+                  <button class="small-button">Додати нотатку</button>
+                </article>
+                <article class="request-card">
+                  <div>
+                    <strong>A-206</strong>
+                    <span>Психологічний стан · контакт залишено</span>
+                  </div>
+                  <p>Людина просить коротку відповідь і матеріал, який можна прочитати самостійно.</p>
+                  <button class="small-button">Підготувати відповідь</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Запис на консультацію</h3>
+                <span>заявки та коди</span>
+              </div>
+              <div class="request-list">
+                <article class="request-card">
+                  <div>
+                    <strong>C-118</strong>
+                    <span>Онлайн · психологічний стан · краще написати</span>
+                  </div>
+                  <p>Контакт: внутрішня пошта. Демо-код для підключення: <b>TK-4812</b></p>
+                  <button class="small-button">Зафіксувати час консультації</button>
+                </article>
+                <article class="request-card">
+                  <div>
+                    <strong>C-119</strong>
+                    <span>Очна зустріч · конфліктна ситуація · краще подзвонити</span>
+                  </div>
+                  <p>Контакт: телефон. Потрібно узгодити зручний час та місце зустрічі.</p>
+                  <button class="small-button">Зафіксувати час консультації</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Пульс колективу</h3>
+                <span>мініаналітика</span>
+              </div>
+              <div class="bar-list">
+                <div class="bar-row">
+                  <span>Стан</span>
+                  <div><i style="width: 68%"></i></div>
+                  <b>6.8</b>
+                </div>
+                <div class="bar-row">
+                  <span>Втома</span>
+                  <div><i style="width: 72%"></i></div>
+                  <b>7.2</b>
+                </div>
+                <div class="bar-row">
+                  <span>Напруга</span>
+                  <div><i style="width: 58%"></i></div>
+                  <b>58%</b>
+                </div>
+              </div>
+              <div class="insight-box">
+                <strong>Що видно</strong>
+                <p>Найчастіше згадують втому після зміни, напружені розмови та нестачу часу на відновлення.</p>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Запропонувати тему тижня</h3>
+                <span>ідеї працівників</span>
+              </div>
+              <div class="request-list">
+                <article class="request-card">
+                  <div>
+                    <strong>T-031</strong>
+                    <span>Відновлення після складної зміни</span>
+                  </div>
+                  <p>Працівники хочуть короткі поради, які можна виконати прямо на робочому місці.</p>
+                  <button class="small-button">Додати до плану</button>
+                </article>
+                <article class="request-card">
+                  <div>
+                    <strong>T-032</strong>
+                    <span>Як говорити про конфлікт без загострення</span>
+                  </div>
+                  <p>Запит на матеріал із простими фразами для складних розмов у відділі.</p>
+                  <button class="small-button">Додати до плану</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="panel panel-wide">
+              <div class="panel-header">
+                <h3>Загальна аналітика</h3>
+                <span>за 7 днів</span>
+              </div>
+              <div class="analytics-columns">
+                <div>
+                  <h4>Найбільш відвідувані сторінки</h4>
+                  <div class="bar-list">
+                    <div class="bar-row">
+                      <span>Самодопомога</span>
+                      <div><i style="width: 76%"></i></div>
+                      <b>76</b>
+                    </div>
+                    <div class="bar-row">
+                      <span>Тема тижня</span>
+                      <div><i style="width: 64%"></i></div>
+                      <b>64</b>
+                    </div>
+                    <div class="bar-row">
+                      <span>Консультація</span>
+                      <div><i style="width: 48%"></i></div>
+                      <b>48</b>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>Сигнали зі звернень і форм</h4>
+                  <div class="bar-list">
+                    <div class="bar-row">
+                      <span>Втома</span>
+                      <div><i style="width: 44%"></i></div>
+                      <b>44%</b>
+                    </div>
+                    <div class="bar-row">
+                      <span>Конфлікти</span>
+                      <div><i style="width: 31%"></i></div>
+                      <b>31%</b>
+                    </div>
+                    <div class="bar-row">
+                      <span>Комунікація</span>
+                      <div><i style="width: 25%"></i></div>
+                      <b>25%</b>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h4>Рекомендація</h4>
+                  <div class="insight-box compact">
+                    <strong>Наступна дія</strong>
+                    <p>Поставити темою тижня відновлення після напруженої зміни, додати коротку вправу дихання на головну та підготувати матеріал про спокійну розмову в конфлікті.</p>
+                  </div>
+                  <div class="insight-box compact">
+                    <strong>Для психолога</strong>
+                    <p>Окремо переглянути анонімні звернення з темами навантаження і комунікації: вони повторюються в різних формах.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="design" aria-labelledby="design-title">
+          <div class="section-heading">
+            <p class="eyebrow">Правила оформлення</p>
+            <h2 id="design-title">Дизайн системи</h2>
+            <p>Окрема сторінка для збору візуальних правил, щоб демо залишалося цілісним під час подальших правок.</p>
+          </div>
+
+          <div class="design-grid">
+            <article class="design-card">
+              <span>Палітра</span>
+              <h3>Спокійна зелено-синя основа</h3>
+              <p>Основні дії виділяються темно-зеленим. Синій використовується для іконок, інформаційних акцентів і вторинних блоків.</p>
+            </article>
+            <article class="design-card">
+              <span>Поверхні</span>
+              <h3>Світлі картки без шуму</h3>
+              <p>Картки майже білі, з тонкою рамкою та м'якою тінню. Декоративні елементи використовуються тільки у великих вступних блоках.</p>
+            </article>
+            <article class="design-card">
+              <span>Кнопки</span>
+              <h3>Одна головна дія</h3>
+              <p>Головна кнопка завжди темно-зелена. Другорядні кнопки світлі, з тонкою рамкою. Червоний використовується тільки для термінових сценаріїв.</p>
+            </article>
+            <article class="design-card">
+              <span>Тон</span>
+              <h3>Підтримка без тиску</h3>
+              <p>Тексти мають бути короткими, спокійними й людяними. Без зайвих медичних формулювань і без відчуття контролю.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="screen" id="resources" aria-labelledby="resources-title">
+          <div class="section-heading">
+            <p class="eyebrow">Що потрібно для запуску</p>
+            <h2 id="resources-title">Ресурси проєкту</h2>
+            <p>Чернетка списку того, що може знадобитися для створення, розміщення та підтримки платформи.</p>
+          </div>
+
+          <div class="resources-list">
+            <article class="resource-card">
+              <div class="resource-icon">IT</div>
+              <div class="resource-copy">
+                <h3>Зв'язок зі службою IT та розробки</h3>
+                <p>Потрібно узгодити технічне розміщення демо або майбутньої системи: місце на сервері, доступи, безпеку, можливий домен і технічну підтримку.</p>
+              </div>
+              <div class="resource-questions">
+                <strong>Питання</strong>
+                <ul>
+                  <li>Чи є внутрішній сервер для розміщення сайту?</li>
+                  <li>Хто може надати доступ або тестове середовище?</li>
+                  <li>Чи потрібен окремий домен або піддомен?</li>
+                  <li>Хто буде відповідальним за технічну підтримку?</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="resource-card">
+              <div class="resource-icon">AI</div>
+              <div class="resource-copy">
+                <h3>Claude Code для розробки</h3>
+                <p>Claude Code потрібен як інструмент для швидкої розробки: він допомагає створювати нові екрани, редагувати код, перевіряти логіку, швидко вносити правки та підтримувати проєкт у робочому стані.</p>
+                <p>Орієнтовна вартість підписки — близько 100 доларів на місяць.</p>
+              </div>
+              <div class="resource-questions">
+                <strong>Питання</strong>
+                <ul>
+                  <li>Хто може оформити або погодити підписку?</li>
+                  <li>Чи зможе підприємство виділити кошти на підписку?</li>
+                  <li>Як правильно оформити витрати на підписку в межах підприємства?</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="resource-card">
+              <div class="resource-icon">PC</div>
+              <div class="resource-copy">
+                <h3>Оптимальні умови для роботи</h3>
+                <ul class="resource-brief-list">
+                  <li>Ноутбук трохи потужніший для розробки, демонстрації та редагування матеріалів.</li>
+                </ul>
+              </div>
+              <div class="resource-questions">
+                <strong>Питання</strong>
+                <ul>
+                  <li>Чи є на підприємстві вільний ноутбук для цих цілей?</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="demo-footer">
+          <button class="ghost-button" data-screen-link="design">Дизайн</button>
+          <button class="ghost-button" data-screen-link="resources">Ресурси</button>
+          <button class="ghost-button" data-screen-link="dashboard">Увійти як психолог</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js?v=25"></script>
+  </body>
+</html>
